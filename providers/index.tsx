@@ -10,11 +10,10 @@ import QueryProvider from "./query.provider";
 import { SessionProvider } from "next-auth/react";
 
 const TopLoader = () => {
-  const { resolvedTheme } = useTheme();
   return (
     <NextTopLoader
       showSpinner={false}
-      color={resolvedTheme === "dark" ? "white" : "black"}
+      color="#f43f5e" // rose-500
     />
   );
 };
@@ -24,11 +23,11 @@ const Providers = ({ children }: { children: React.ReactNode }) => {
     <SessionProvider>
       <ThemeProvider
         attribute="class"
-        defaultTheme="system"
+        defaultTheme="light"
         enableSystem
         disableTransitionOnChange
         enableColorScheme
-        storageKey="admin-theme"
+        storageKey="theme"
       >
         <QueryProvider>
           <TopLoader />

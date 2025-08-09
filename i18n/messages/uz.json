@@ -6,5 +6,11 @@
     "heroSearchPlaceholder": "Tadbirlarni qidirish...",
     "heroSearchCtaButton": "Qidirish",
     "heroKeywordsForSearch": "“Konsert”, “seminar”, “texnik uchrashuv” kabi kalit soʻzlarni sinab koʻring."
+  },
+  "Navbar": {
+    "getStarted": "Boshlash",
+    "home": "Bosh sahifa",
+    "search": "Qidirish",
+    "filter": "Filter"
   }
 }

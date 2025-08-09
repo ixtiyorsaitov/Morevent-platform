@@ -6,5 +6,11 @@
     "heroSearchPlaceholder": "Поиск событий...",
     "heroSearchCtaButton": "Поиск",
     "heroKeywordsForSearch": "Попробуйте использовать такие ключевые слова, как: «концерт», «семинар», «техническая встреча»."
+  },
+  "Navbar": {
+    "getStarted": "Начать",
+    "home": "Главная",
+    "search": "Поиск",
+    "filter": "Фильтр"
   }
 }

@@ -6,5 +6,11 @@
     "heroSearchPlaceholder": "Search events...",
     "heroSearchCtaButton": "Search",
     "heroKeywordsForSearch": "Try keywords like: “concert”, “workshop”, “tech meetup”"
+  },
+  "Navbar": {
+    "getStarted": "Get started",
+    "home": "Home",
+    "search": "Search",
+    "filter": "Filter"
   }
 }
