@@ -5,9 +5,15 @@ import { Input } from "@/components/ui/input";
 import { Search } from "lucide-react";
 import { useTranslations } from "next-intl";
 import Image from "next/image";
+import { useEffect, useState } from "react";
 
 export default function Hero() {
   const t = useTranslations("HomePage");
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
 
   return (
     <section
@@ -15,7 +21,7 @@ export default function Hero() {
       className="relative isolate flex w-full items-center justify-center"
     >
       {/* Background image */}
-      <div className="h-[80vh] w-full">
+      <div className="h-screen w-full">
         <Image
           src="/images/hero.jpg"
           alt="Discover events background"
@@ -43,7 +49,9 @@ export default function Hero() {
       {/* Content */}
       <div className="absolute inset-0 z-10 flex items-center justify-center px-6">
         <div className="mx-auto w-full max-w-3xl text-center text-white">
-          <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs font-medium text-white/90 backdrop-blur-md">
+          <span
+            className={`inline-flex translate-y-10 items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs font-medium text-white/90 opacity-0 backdrop-blur-md transition delay-0 duration-700 ease-out ${mounted ? "translate-y-0 opacity-100" : ""}`}
+          >
             {/* Decorative pulse dot */}
             <span
               className="inline-block size-2 animate-pulse rounded-full bg-amber-300"
@@ -52,19 +60,23 @@ export default function Hero() {
             {t("heroBadge")}
           </span>
 
-          <h1 className="mt-5 text-4xl leading-tight font-bold text-balance sm:text-5xl md:text-6xl">
+          <h1
+            className={`mt-5 translate-y-10 text-4xl leading-tight font-bold text-balance opacity-0 transition delay-200 duration-700 ease-out sm:text-5xl md:text-6xl ${mounted ? "translate-y-0 opacity-100" : ""}`}
+          >
             <span className="bg-gradient-to-r from-rose-200 via-amber-200 to-rose-100 bg-clip-text text-transparent">
               {t("heroTitle")}
             </span>
           </h1>
 
-          <p className="mt-4 text-base text-pretty text-white/85 sm:text-lg">
+          <p
+            className={`mt-4 translate-y-10 text-base text-pretty text-white/85 opacity-0 transition delay-300 duration-700 ease-out sm:text-lg ${mounted ? "translate-y-0 opacity-100" : ""}`}
+          >
             {t("heroDescription")}
           </p>
 
           {/* Search */}
           <form
-            className="mt-8"
+            className={`mt-8 translate-y-10 opacity-0 transition delay-500 duration-700 ease-out ${mounted ? "translate-y-0 opacity-100" : ""}`}
             aria-label="Search events"
             onSubmit={(e) => e.preventDefault()}
           >
