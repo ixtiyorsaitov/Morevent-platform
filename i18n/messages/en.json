@@ -1,0 +1,10 @@
+{
+  "HomePage": {
+    "heroBadge": "Find your next experience",
+    "heroTitle": "Discover Events Near You",
+    "heroDescription": "Find amazing events, discounts, and offers in your city",
+    "heroSearchPlaceholder": "Search events...",
+    "heroSearchCtaButton": "Search",
+    "heroKeywordsForSearch": "Try keywords like: “concert”, “workshop”, “tech meetup”"
+  }
+}
